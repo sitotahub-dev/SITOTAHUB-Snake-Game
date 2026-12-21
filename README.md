@@ -20,13 +20,13 @@ pip install pygame
 
 bash
 
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY-NAME.git 
+git clone https://github.com/sitotahub-dev/SITOTA-HUB-Snake-Game.git 
 
 Navigate to the project folder:
 
 bash
 
-cd YOUR-REPOSITORY-NAME 
+cd SITOTA-HUB-Snake-Game
 
 Install the required library:
 
