@@ -19,8 +19,7 @@ pip install pygame
 🚀 How to Run the GameClone this repository:
 
 bash
-
-git clone https://github.com/sitotahub-dev/SITOTAHUB-Snake-Game.git 
+https://github.com/sitotahub-dev/SITOTAHUB-Snake-Game/blob/main/Snake-game.py.git
 
 Navigate to the project folder:
 
